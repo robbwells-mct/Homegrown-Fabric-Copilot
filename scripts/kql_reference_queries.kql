@@ -1,0 +1,65 @@
+// ============================================================
+// KQL Reference Queries for Real-Time Intelligence (Module 5)
+// ============================================================
+// Run these in the ECommerce_RealTime Eventhouse / KQL Database
+// against the OrderEvents table.
+// ============================================================
+
+// 1. Revenue per Minute (last hour)
+OrderEvents
+| where event_time >= ago(1h)
+| summarize
+    total_revenue = sum(total_amount),
+    order_count = count()
+    by bin(event_time, 1m)
+| order by event_time desc
+
+// 2. Top 10 Products (last 15 minutes)
+OrderEvents
+| where event_time >= ago(15m)
+| summarize
+    total_sold = sum(quantity),
+    revenue = sum(total_amount)
+    by product_name, category
+| top 10 by revenue desc
+
+// 3. Orders by State (last hour)
+OrderEvents
+| where event_time >= ago(1h)
+| summarize
+    order_count = count(),
+    revenue = sum(total_amount)
+    by state
+| order by revenue desc
+
+// 4. Payment Method Distribution (live)
+OrderEvents
+| where event_time >= ago(1h)
+| summarize count() by payment_method
+| render piechart
+
+// 5. Category Revenue Trend (2-hour window, 10-min bins)
+OrderEvents
+| where event_time >= ago(2h)
+| summarize revenue = sum(total_amount) by bin(event_time, 10m), category
+| render timechart
+
+// 6. Average Order Value Over Time
+OrderEvents
+| where event_time >= ago(1h)
+| summarize avg_order = avg(total_amount) by bin(event_time, 5m)
+| render timechart
+
+// 7. Anomaly Detection — Order Volume Spikes
+OrderEvents
+| where event_time >= ago(2h)
+| summarize order_count = count() by bin(event_time, 5m)
+| extend baseline = series_stats_dynamic(pack_array(order_count))
+| where order_count > 2 * avg(order_count)
+| order by event_time desc
+
+// 8. Unique Customers per Minute
+OrderEvents
+| where event_time >= ago(30m)
+| summarize unique_customers = dcount(customer_id) by bin(event_time, 1m)
+| render timechart

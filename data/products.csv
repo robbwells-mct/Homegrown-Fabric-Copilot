@@ -1,0 +1,101 @@
+product_id,product_name,category,subcategory,unit_price,supplier
+2001,Laptop,Electronics,Electronics - General,772.86,Zeta Direct
+2002,Smartphone,Electronics,Electronics - General,857.08,Beta Wholesale
+2003,Tablet,Electronics,Electronics - General,668.3,Gamma Global
+2004,Headphones,Electronics,Electronics - General,146.14,Beta Wholesale
+2005,Smart Watch,Electronics,Electronics - General,1109.06,Gamma Wholesale
+2006,Camera,Electronics,Electronics - General,425.76,Beta Global
+2007,Monitor,Electronics,Electronics - General,853.48,Delta Supply Co
+2008,Keyboard,Electronics,Electronics - General,331.15,Zeta Supply Co
+2009,Mouse,Electronics,Electronics - General,571.38,Alpha Global
+2010,Speaker,Electronics,Electronics - General,815.99,Gamma Supply Co
+2011,Charger,Electronics,Electronics - General,64.56,Gamma Supply Co
+2012,USB Hub,Electronics,Electronics - General,238.41,Sigma Wholesale
+2013,Webcam,Electronics,Electronics - General,644.81,Omega Industries
+2014,Router,Electronics,Electronics - General,477.65,Omega Supply Co
+2015,External SSD,Electronics,Electronics - General,937.14,Alpha Global
+2016,Drone,Electronics,Electronics - General,978.17,Omega Wholesale
+2017,E-Reader,Electronics,Electronics - General,123.45,Beta Direct
+2018,Microphone,Electronics,Electronics - General,573.48,Sigma Supply Co
+2019,Power Bank,Electronics,Electronics - General,624.55,Gamma Global
+2020,TV,Electronics,Electronics - General,230.91,Beta Wholesale
+2021,T-Shirt,Clothing,Clothing - General,138.08,Beta Industries
+2022,Jeans,Clothing,Clothing - General,150.75,Alpha Supply Co
+2023,Jacket,Clothing,Clothing - General,173.15,Alpha Industries
+2024,Sneakers,Clothing,Clothing - General,18.74,Sigma Direct
+2025,Dress,Clothing,Clothing - General,184.84,Gamma Supply Co
+2026,Sweater,Clothing,Clothing - General,115.04,Zeta Industries
+2027,Shorts,Clothing,Clothing - General,71.14,Zeta Global
+2028,Hoodie,Clothing,Clothing - General,61.54,Beta Wholesale
+2029,Blazer,Clothing,Clothing - General,80.83,Alpha Industries
+2030,Skirt,Clothing,Clothing - General,52.41,Alpha Direct
+2031,Polo Shirt,Clothing,Clothing - General,23.1,Kappa Global
+2032,Coat,Clothing,Clothing - General,156.97,Omega Global
+2033,Sandals,Clothing,Clothing - General,26.41,Kappa Supply Co
+2034,Boots,Clothing,Clothing - General,80.09,Omega Wholesale
+2035,Scarf,Clothing,Clothing - General,159.06,Delta Direct
+2036,Hat,Clothing,Clothing - General,79.97,Kappa Industries
+2037,Gloves,Clothing,Clothing - General,149.17,Delta Industries
+2038,Belt,Clothing,Clothing - General,11.21,Zeta Supply Co
+2039,Socks Pack,Clothing,Clothing - General,54.27,Sigma Supply Co
+2040,Leggings,Clothing,Clothing - General,190.69,Alpha Direct
+2041,Blender,Home & Kitchen,Home & Kitchen - General,256.97,Omega Supply Co
+2042,Toaster,Home & Kitchen,Home & Kitchen - General,73.48,Delta Direct
+2043,Coffee Maker,Home & Kitchen,Home & Kitchen - General,155.23,Alpha Industries
+2044,Vacuum,Home & Kitchen,Home & Kitchen - General,217.82,Beta Supply Co
+2045,Air Fryer,Home & Kitchen,Home & Kitchen - General,277.56,Zeta Global
+2046,Cookware Set,Home & Kitchen,Home & Kitchen - General,145.66,Beta Wholesale
+2047,Knife Set,Home & Kitchen,Home & Kitchen - General,42.24,Gamma Direct
+2048,Cutting Board,Home & Kitchen,Home & Kitchen - General,36.33,Alpha Direct
+2049,Water Filter,Home & Kitchen,Home & Kitchen - General,203.8,Gamma Industries
+2050,Instant Pot,Home & Kitchen,Home & Kitchen - General,98.13,Sigma Direct
+2051,Rice Cooker,Home & Kitchen,Home & Kitchen - General,214.71,Sigma Global
+2052,Food Processor,Home & Kitchen,Home & Kitchen - General,144.04,Delta Supply Co
+2053,Dish Set,Home & Kitchen,Home & Kitchen - General,283.91,Gamma Wholesale
+2054,Towel Set,Home & Kitchen,Home & Kitchen - General,46.06,Beta Industries
+2055,Bedding Set,Home & Kitchen,Home & Kitchen - General,143.13,Sigma Direct
+2056,Pillow,Home & Kitchen,Home & Kitchen - General,49.41,Sigma Industries
+2057,Lamp,Home & Kitchen,Home & Kitchen - General,143.8,Kappa Global
+2058,Rug,Home & Kitchen,Home & Kitchen - General,257.96,Beta Industries
+2059,Curtains,Home & Kitchen,Home & Kitchen - General,245.17,Omega Wholesale
+2060,Storage Bins,Home & Kitchen,Home & Kitchen - General,26.49,Sigma Industries
+2061,Fiction Novel,Books,Books - General,8.19,Delta Global
+2062,Non-Fiction,Books,Books - General,18.87,Alpha Global
+2063,Cookbook,Books,Books - General,14.11,Gamma Supply Co
+2064,Self-Help,Books,Books - General,38.32,Kappa Wholesale
+2065,Biography,Books,Books - General,31.18,Delta Supply Co
+2066,Science Book,Books,Books - General,21.17,Gamma Supply Co
+2067,History Book,Books,Books - General,5.42,Delta Industries
+2068,Art Book,Books,Books - General,11.93,Zeta Global
+2069,Travel Guide,Books,Books - General,29.02,Beta Wholesale
+2070,Children's Book,Books,Books - General,25.51,Beta Supply Co
+2071,Comic Book,Books,Books - General,39.9,Delta Direct
+2072,Poetry,Books,Books - General,33.33,Beta Global
+2073,Business Book,Books,Books - General,9.29,Kappa Supply Co
+2074,Tech Manual,Books,Books - General,10.88,Zeta Direct
+2075,Fantasy Novel,Books,Books - General,22.36,Zeta Direct
+2076,Mystery Novel,Books,Books - General,11.05,Delta Industries
+2077,Romance Novel,Books,Books - General,14.62,Kappa Industries
+2078,Thriller,Books,Books - General,6.21,Delta Global
+2079,Educational,Books,Books - General,22.46,Kappa Supply Co
+2080,Reference,Books,Books - General,8.07,Zeta Industries
+2081,Yoga Mat,Sports & Outdoors,Sports & Outdoors - General,215.43,Delta Wholesale
+2082,Dumbbells,Sports & Outdoors,Sports & Outdoors - General,399.47,Zeta Global
+2083,Running Shoes,Sports & Outdoors,Sports & Outdoors - General,245.05,Kappa Global
+2084,Bicycle,Sports & Outdoors,Sports & Outdoors - General,457.21,Sigma Direct
+2085,Tent,Sports & Outdoors,Sports & Outdoors - General,142.51,Alpha Global
+2086,Sleeping Bag,Sports & Outdoors,Sports & Outdoors - General,302.59,Alpha Global
+2087,Water Bottle,Sports & Outdoors,Sports & Outdoors - General,38.71,Kappa Wholesale
+2088,Backpack,Sports & Outdoors,Sports & Outdoors - General,185.14,Delta Industries
+2089,Fitness Tracker,Sports & Outdoors,Sports & Outdoors - General,59.07,Delta Global
+2090,Resistance Bands,Sports & Outdoors,Sports & Outdoors - General,271.51,Alpha Industries
+2091,Jump Rope,Sports & Outdoors,Sports & Outdoors - General,292.09,Zeta Global
+2092,Hiking Boots,Sports & Outdoors,Sports & Outdoors - General,468.25,Gamma Industries
+2093,Camping Stove,Sports & Outdoors,Sports & Outdoors - General,125.91,Sigma Global
+2094,Fishing Rod,Sports & Outdoors,Sports & Outdoors - General,457.85,Alpha Global
+2095,Basketball,Sports & Outdoors,Sports & Outdoors - General,474.3,Gamma Wholesale
+2096,Soccer Ball,Sports & Outdoors,Sports & Outdoors - General,474.7,Kappa Wholesale
+2097,Tennis Racket,Sports & Outdoors,Sports & Outdoors - General,161.44,Kappa Supply Co
+2098,Skateboard,Sports & Outdoors,Sports & Outdoors - General,54.23,Delta Wholesale
+2099,Surfboard,Sports & Outdoors,Sports & Outdoors - General,117.22,Kappa Supply Co
+2100,Golf Clubs,Sports & Outdoors,Sports & Outdoors - General,172.55,Delta Industries
